@@ -1,36 +1,120 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🔧 Convertisseur Multi-Outils
 
-## Getting Started
+Une application moderne de conversion développée avec **Next.js 14**, **TypeScript** et **Tailwind CSS**.
 
-First, run the development server:
+![Version](https://img.shields.io/badge/version-1.0.0-orange)
+![Next.js](https://img.shields.io/badge/Next.js-14.2-black)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue)
 
+## ✨ Fonctionnalités
+
+- 💱 **Convertisseur de devises** - Taux de change en temps réel via API
+- 📏 **Convertisseur d'unités** - Longueur et poids
+- 🌡️ **Convertisseur de température** - Celsius, Fahrenheit, Kelvin
+- 💰 **Calculateur de pourboire** - Avec split par personne
+- 📜 **Historique des conversions** - Garde les 20 dernières conversions
+- 🎨 **Design moderne** - Charte graphique orange et noir
+- 📱 **Responsive** - Fonctionne sur tous les appareils
+
+## 🚀 Installation
+
+### Prérequis
+
+- Node.js 18+ 
+- npm ou yarn
+
+### Étapes
 ```bash
+# 1. Cloner le projet
+git clone https://github.com/votre-username/convertisseur-multi-outils.git
+cd convertisseur-multi-outils
+
+# 2. Installer les dépendances
+npm install
+
+# 3. Lancer le serveur de développement
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# 4. Ouvrir dans le navigateur
+# http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📦 Scripts disponibles
+```bash
+npm run dev      # Démarre le serveur de développement
+npm run build    # Build l'application pour la production
+npm run start    # Lance le serveur de production
+npm run lint     # Vérifie le code avec ESLint
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🏗️ Structure du projet
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+convertisseur-multi-outils/
+├── app/
+│   ├── components/          # Composants React
+│   │   ├── CurrencyConverter.tsx
+│   │   ├── UnitConverter.tsx
+│   │   ├── TemperatureConverter.tsx
+│   │   ├── TipCalculator.tsx
+│   │   └── HistoryPanel.tsx
+│   ├── layout.tsx          # Layout principal
+│   ├── page.tsx            # Page d'accueil
+│   └── globals.css         # Styles globaux
+├── lib/
+│   ├── utils.ts            # Fonctions utilitaires
+│   └── converters.ts       # Logique de conversion
+└── public/                 # Fichiers statiques
 
-## Learn More
+## 🛠️ Technologies utilisées
 
-To learn more about Next.js, take a look at the following resources:
+- **Framework** : Next.js 14 (App Router)
+- **Langage** : TypeScript
+- **Styling** : Tailwind CSS
+- **Icônes** : Lucide React
+- **API** : ExchangeRate-API pour les devises
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🎨 Charte graphique
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Couleurs principales** : 
+  - Orange (#f97316)
+  - Ambre (#fbbf24)
+  - Noir (#000000)
+  - Gris foncé (#1f2937)
 
-## Deploy on Vercel
+## 📝 API utilisée
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+L'application utilise [ExchangeRate-API](https://www.exchangerate-api.com/) pour récupérer les taux de change en temps réel.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Limite gratuite** : 1500 requêtes/mois
+
+## 🔮 Fonctionnalités futures
+
+- [ ] Mode hors ligne avec cache
+- [ ] Personnalisation des devises favorites
+- [ ] Export de l'historique (CSV, PDF)
+- [ ] Graphiques d'évolution des taux
+- [ ] Support de plus d'unités
+- [ ] Mode sombre/clair
+
+## 🤝 Contribution
+
+Les contributions sont les bienvenues ! N'hésitez pas à ouvrir une issue ou une pull request.
+
+## 📄 Licence
+
+Ce projet est sous licence MIT.
+
+## 👤 Auteur
+
+Votre Nom - [@votre-username](https://github.com/votre-username)
+
+## 🙏 Remerciements
+
+- [Next.js](https://nextjs.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Lucide Icons](https://lucide.dev/)
+- [ExchangeRate-API](https://www.exchangerate-api.com/)
+
+---
+
+⭐ Si vous aimez ce projet, n'hésitez pas à lui donner une étoile sur GitHub !
